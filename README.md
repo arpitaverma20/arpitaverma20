@@ -85,11 +85,6 @@ Computer Vision project for automated attendance using face recognition.
 
 ---
 
-# 📫 Contact
-
-- **Email:** your_email@gmail.com
-- **LinkedIn:** https://linkedin.com/in/your-profile
-- **GitHub:** https://github.com/arpitaverma20
 
 <!--
 **arpitaverma20/arpitaverma20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
