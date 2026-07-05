@@ -4,8 +4,7 @@
 
 I build production-ready AI applications using Generative AI, Large Language Models (LLMs), FastAPI, and Machine Learning—from backend development and model integration to deployment-ready solutions.
 
-- **Core Focus:** Generative AI, LLMs, RAG, NLP, AI Agents
-- **Tooling:** Python, FastAPI, LangChain, Hugging Face, Gemini API, SQLAlchemy, Docker, Git
+
 - **Looking for:** AI/ML, GenAI, LLM & Backend Internship / Entry-Level Roles
 
 ---
